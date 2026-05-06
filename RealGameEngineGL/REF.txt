@@ -1,0 +1,7 @@
+PowerShell Copy-Item "-Path '$(SolutionDir)OUT\*'  -Destination  '$(SolutionDir)x64\Debug' -Recurse -Force"
+PowerShell New-Item -ItemType File -Path '$(SolutionDir)x64\Debug\Shaders\VertexShader.glsl' -Force
+PowerShell Copy-Item "-Path '$(ProjectDir)VertexShader.glsl'  -Destination  '$(SolutionDir)x64\Debug\Shaders\VertexShader.glsl' -Recurse -Force"
+PowerShell New-Item -ItemType File -Path '$(SolutionDir)x64\Debug\Shaders\FragmentShader.glsl' -Force
+PowerShell Copy-Item "-Path '$(ProjectDir)FragmentShader.glsl'  -Destination  '$(SolutionDir)x64\Debug\Shaders\FragmentShader.glsl' -Recurse -Force"
+///||\\\
+https://stackoverflow.com/questions/67400482/access-violation-executing-location-0x0000000000000000-opengl-with-glad-and-glf

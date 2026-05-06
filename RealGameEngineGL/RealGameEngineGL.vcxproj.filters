@@ -1,0 +1,289 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="DisplayManagement">
+      <UniqueIdentifier>{4eb2b91a-dcd7-451e-903c-d149970d1c66}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="MAIN">
+      <UniqueIdentifier>{34338b3f-325a-447c-b142-015e2ee93055}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ApplicationManagement">
+      <UniqueIdentifier>{25140cd8-117a-48e6-be5f-af13bf27ba63}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GraphicsEngine">
+      <UniqueIdentifier>{a7e6d811-3343-4ba8-aa02-94f6bb7e8295}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GraphicsEngine\ModelLoader">
+      <UniqueIdentifier>{176990e3-d0d3-4b10-a38d-5727d2b68572}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GraphicsEngine\Renderer">
+      <UniqueIdentifier>{f7987d1c-d9ae-4544-9d2d-2d93ef50baa1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="INCLUDES">
+      <UniqueIdentifier>{b5080f81-8202-42ca-bce5-1eff0341de24}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="REF">
+      <UniqueIdentifier>{fe5b8d15-642f-48e5-b886-2f01c12d1564}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GraphicsEngine\Shaders">
+      <UniqueIdentifier>{42b05a5f-2a8c-4804-aef8-77d3edeaca31}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UTILITY">
+      <UniqueIdentifier>{5482e6cc-3efa-4dde-bd09-a514700d41d3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="MATH">
+      <UniqueIdentifier>{8f4663f1-42e1-4ccc-92b9-c16ae247faa6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GraphicsEngine\Textures">
+      <UniqueIdentifier>{5d2ba3d2-e18a-4851-a24a-a5f052273c3b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GraphicsEngine\Models">
+      <UniqueIdentifier>{60bde3c8-4066-438f-b152-49ca052b588f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GraphicsEngine\Models\RawModel">
+      <UniqueIdentifier>{c4df260f-1ceb-4754-89cc-ac19e5f7ae2f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GraphicsEngine\Models\TexturedModel">
+      <UniqueIdentifier>{2078bd4a-33ab-4d8f-bd44-59f55243005a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UTILITY\Structs">
+      <UniqueIdentifier>{be847ab0-349a-4f1e-97c6-dee8fefe4723}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UTILITY\Base">
+      <UniqueIdentifier>{23a79695-dda7-416a-9ac7-cdc8d01c12c2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UTILITY\Vector3">
+      <UniqueIdentifier>{acd0b9c4-dc85-41f8-a22c-7c7e4b2cc321}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UTILITY\Matrix4">
+      <UniqueIdentifier>{c8dde555-a402-41f5-bbd5-057bd48dbc38}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GraphicsEngine\Camera">
+      <UniqueIdentifier>{3d0f83d0-d35b-404a-abda-c8db62f43582}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="InputSystem">
+      <UniqueIdentifier>{1431ddcd-7348-46fe-b48f-5e55b2e296ba}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GraphicsEngine\OBJLoader">
+      <UniqueIdentifier>{625d0986-ef69-4ef2-9a7b-5fcfb50867cd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UTILITY\Vector2">
+      <UniqueIdentifier>{d4246998-1531-46c8-a197-a62072a90b2f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GraphicsEngine\Light">
+      <UniqueIdentifier>{cafd0875-a278-4c54-90b2-08da6f43df77}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GraphicsEngine\Objects">
+      <UniqueIdentifier>{a9e27d62-718b-433a-b701-896557dda9c1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GraphicsEngine\Objects\Surface">
+      <UniqueIdentifier>{00e8465b-08c9-48cd-860a-1cad4a95a526}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GraphicsEngine\RenderEntity">
+      <UniqueIdentifier>{13d7f9a9-d83b-46f7-8963-8a1a428eb6e0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GraphicsEngine\Shaders\GLSL">
+      <UniqueIdentifier>{044990ae-7cbb-4520-a75c-6505cd47873c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GraphicsEngine\Models\Model">
+      <UniqueIdentifier>{5e8be99a-e55a-49ef-8a86-2bb4818a7240}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>MAIN</Filter>
+    </ClCompile>
+    <ClCompile Include="DisplayManagement.cpp">
+      <Filter>DisplayManagement</Filter>
+    </ClCompile>
+    <ClCompile Include="ApplicationManagement.cpp">
+      <Filter>ApplicationManagement</Filter>
+    </ClCompile>
+    <ClCompile Include="RawModel.cpp">
+      <Filter>GraphicsEngine\Models\RawModel</Filter>
+    </ClCompile>
+    <ClCompile Include="ModelLoader.cpp">
+      <Filter>GraphicsEngine\ModelLoader</Filter>
+    </ClCompile>
+    <ClCompile Include="EntityRenderer.cpp">
+      <Filter>GraphicsEngine\Renderer</Filter>
+    </ClCompile>
+    <ClCompile Include="ShaderProgram.cpp">
+      <Filter>GraphicsEngine\Shaders</Filter>
+    </ClCompile>
+    <ClCompile Include="Math.cpp">
+      <Filter>MATH</Filter>
+    </ClCompile>
+    <ClCompile Include="EntityShader.cpp">
+      <Filter>GraphicsEngine\Shaders</Filter>
+    </ClCompile>
+    <ClCompile Include="ModelTexture.cpp">
+      <Filter>GraphicsEngine\Textures</Filter>
+    </ClCompile>
+    <ClCompile Include="TexturedModel.cpp">
+      <Filter>GraphicsEngine\Models\TexturedModel</Filter>
+    </ClCompile>
+    <ClCompile Include="Structs.cpp">
+      <Filter>UTILITY\Structs</Filter>
+    </ClCompile>
+    <ClCompile Include="Utility.cpp">
+      <Filter>UTILITY\Base</Filter>
+    </ClCompile>
+    <ClCompile Include="Vector3.cpp">
+      <Filter>UTILITY\Vector3</Filter>
+    </ClCompile>
+    <ClCompile Include="Matrix4.cpp">
+      <Filter>UTILITY\Matrix4</Filter>
+    </ClCompile>
+    <ClCompile Include="RenderEntity.cpp">
+      <Filter>GraphicsEngine\RenderEntity</Filter>
+    </ClCompile>
+    <ClCompile Include="Camera.cpp">
+      <Filter>GraphicsEngine\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="InputSystem.cpp">
+      <Filter>InputSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="OBJLoader.cpp">
+      <Filter>GraphicsEngine\OBJLoader</Filter>
+    </ClCompile>
+    <ClCompile Include="Vector2.cpp">
+      <Filter>UTILITY\Vector2</Filter>
+    </ClCompile>
+    <ClCompile Include="Light.cpp">
+      <Filter>GraphicsEngine\Light</Filter>
+    </ClCompile>
+    <ClCompile Include="MasterRenderer.cpp">
+      <Filter>GraphicsEngine\Renderer</Filter>
+    </ClCompile>
+    <ClCompile Include="Surface.cpp">
+      <Filter>GraphicsEngine\Objects\Surface</Filter>
+    </ClCompile>
+    <ClCompile Include="SurfaceShader.cpp">
+      <Filter>GraphicsEngine\Shaders</Filter>
+    </ClCompile>
+    <ClCompile Include="SurfaceRenderer.cpp">
+      <Filter>GraphicsEngine\Renderer</Filter>
+    </ClCompile>
+    <ClCompile Include="Model.cpp">
+      <Filter>GraphicsEngine\Models\Model</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="DisplayManagement.h">
+      <Filter>DisplayManagement</Filter>
+    </ClInclude>
+    <ClInclude Include="ApplicationManagement.h">
+      <Filter>ApplicationManagement</Filter>
+    </ClInclude>
+    <ClInclude Include="RawModel.h">
+      <Filter>GraphicsEngine\Models\RawModel</Filter>
+    </ClInclude>
+    <ClInclude Include="ModelLoader.h">
+      <Filter>GraphicsEngine\ModelLoader</Filter>
+    </ClInclude>
+    <ClInclude Include="EntityRenderer.h">
+      <Filter>GraphicsEngine\Renderer</Filter>
+    </ClInclude>
+    <ClInclude Include="GL_INCLUDES.h">
+      <Filter>INCLUDES</Filter>
+    </ClInclude>
+    <ClInclude Include="ShaderProgram.h">
+      <Filter>GraphicsEngine\Shaders</Filter>
+    </ClInclude>
+    <ClInclude Include="Math.h">
+      <Filter>MATH</Filter>
+    </ClInclude>
+    <ClInclude Include="Math.hpp">
+      <Filter>MATH</Filter>
+    </ClInclude>
+    <ClInclude Include="EntityShader.h">
+      <Filter>GraphicsEngine\Shaders</Filter>
+    </ClInclude>
+    <ClInclude Include="ModelTexture.h">
+      <Filter>GraphicsEngine\Textures</Filter>
+    </ClInclude>
+    <ClInclude Include="TexturedModel.h">
+      <Filter>GraphicsEngine\Models\TexturedModel</Filter>
+    </ClInclude>
+    <ClInclude Include="Structs.hpp">
+      <Filter>UTILITY\Structs</Filter>
+    </ClInclude>
+    <ClInclude Include="Structs.h">
+      <Filter>UTILITY\Structs</Filter>
+    </ClInclude>
+    <ClInclude Include="Utility.hpp">
+      <Filter>UTILITY\Base</Filter>
+    </ClInclude>
+    <ClInclude Include="Utility.h">
+      <Filter>UTILITY\Base</Filter>
+    </ClInclude>
+    <ClInclude Include="Vector3.h">
+      <Filter>UTILITY\Vector3</Filter>
+    </ClInclude>
+    <ClInclude Include="Vector3.hpp">
+      <Filter>UTILITY\Vector3</Filter>
+    </ClInclude>
+    <ClInclude Include="Matrix4.h">
+      <Filter>UTILITY\Matrix4</Filter>
+    </ClInclude>
+    <ClInclude Include="Matrix4.hpp">
+      <Filter>UTILITY\Matrix4</Filter>
+    </ClInclude>
+    <ClInclude Include="RenderEntity.h">
+      <Filter>GraphicsEngine\RenderEntity</Filter>
+    </ClInclude>
+    <ClInclude Include="Camera.h">
+      <Filter>GraphicsEngine\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="InputSystem.h">
+      <Filter>InputSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="OBJLoader.h">
+      <Filter>GraphicsEngine\OBJLoader</Filter>
+    </ClInclude>
+    <ClInclude Include="Vector2.h">
+      <Filter>UTILITY\Vector2</Filter>
+    </ClInclude>
+    <ClInclude Include="Vector2.hpp">
+      <Filter>UTILITY\Vector2</Filter>
+    </ClInclude>
+    <ClInclude Include="Light.h">
+      <Filter>GraphicsEngine\Light</Filter>
+    </ClInclude>
+    <ClInclude Include="MasterRenderer.h">
+      <Filter>GraphicsEngine\Renderer</Filter>
+    </ClInclude>
+    <ClInclude Include="Surface.h">
+      <Filter>GraphicsEngine\Objects\Surface</Filter>
+    </ClInclude>
+    <ClInclude Include="SurfaceShader.h">
+      <Filter>GraphicsEngine\Shaders</Filter>
+    </ClInclude>
+    <ClInclude Include="SurfaceRenderer.h">
+      <Filter>GraphicsEngine\Renderer</Filter>
+    </ClInclude>
+    <ClInclude Include="Model.h">
+      <Filter>GraphicsEngine\Models\Model</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="REF.txt">
+      <Filter>REF</Filter>
+    </Text>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="FragmentShader.glsl">
+      <Filter>GraphicsEngine\Shaders\GLSL</Filter>
+    </None>
+    <None Include="VertexShader.glsl">
+      <Filter>GraphicsEngine\Shaders\GLSL</Filter>
+    </None>
+    <None Include="SurfaceVertexShader.glsl">
+      <Filter>GraphicsEngine\Shaders\GLSL</Filter>
+    </None>
+    <None Include="SurfaceFragmentShader.glsl">
+      <Filter>GraphicsEngine\Shaders\GLSL</Filter>
+    </None>
+  </ItemGroup>
+</Project>
